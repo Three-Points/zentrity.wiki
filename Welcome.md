@@ -1,8 +1,4 @@
-<h1 style="text-align: center"> City Server </h1>
-
-<p style="text-align: center">
-	<img src="https://img.shields.io/badge/version-0.0.0-EBCB8B?style=for-the-badge&logo=node.js&logoColor=EBCB8B" alt="JavaScript" />
-</p>
+<img src="https://img.shields.io/badge/version-0.0.0-EBCB8B?style=for-the-badge&logo=node.js&logoColor=EBCB8B" alt="JavaScript" />
 
 ### ✨Introduction
 
