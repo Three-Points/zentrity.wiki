@@ -1,2 +1,1 @@
-- [Home](readme.md)
-  - [Contributing](contributing.md 'First stepst for contribute')
+- [Home](https://github.com/Three-Points/city-server/wiki/Welcome)
