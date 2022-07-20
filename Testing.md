@@ -32,6 +32,8 @@ Example:
 > Note.
 > The examples are applied along of this project to having a coverage over 90%.
 
+[![codes](https://img.shields.io/badge/Test_codes-ECEFF4?style=for-the-badge&logo=Github&logoColor=2E3440)](https://github.com/Three-Points/zentrity/tree/development/test)
+
 ### Unit tests
 
 Unit tests are the basic level, limited to the application resource. They consist of the individual tests of methods and functions of classes, components or modules.
