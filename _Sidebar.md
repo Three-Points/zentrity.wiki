@@ -1,1 +1,1 @@
-- [Home](https://github.com/Three-Points/city-server/wiki/Welcome)
+- [Home](https://github.com/Three-Points/city-server/wiki/Home)
